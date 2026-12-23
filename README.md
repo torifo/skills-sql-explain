@@ -69,3 +69,9 @@ cp -r /tmp/skills-sql-explain/sql-explain ~/.claude/skills/
 #### 関連スキル
 
 - [skills-mongo-pattern](https://github.com/torifo/skills-mongo-pattern) — 同様のアクセスパターン思考でMongoDBのスキーマ設計を行う
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
